@@ -1,0 +1,33 @@
+body {
+  background-color: rgb(37, 37, 73);
+  color: rgb(125, 125, 238);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#file-btn {
+  padding: 1em;
+  background-color: rgb(125, 125, 238);
+  color: azure;
+  border-radius: 10px;
+  box-shadow: 1px 1px 5px 0 black;
+  font-size: larger;
+  border: none;
+}
+
+#file-btn:hover {
+  transform: scale(1.1);
+}
+
+#file-btn:active {
+  transform: scale(1);
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
